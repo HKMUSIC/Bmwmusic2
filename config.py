@@ -40,15 +40,15 @@ API_KEY = getenv("API_KEY")
 
 UPSTREAM_REPO = getenv(
     "UPSTREAM_REPO",
-    "https://github.com/hkmusic/Bmwmusic",
+    "https://github.com/hkmusic/Bmwmusic2",
 )
 UPSTREAM_BRANCH = getenv("UPSTREAM_BRANCH", "master")
 GIT_TOKEN = getenv(
     "GIT_TOKEN", None
 )  # Fill this variable if your upstream repository is private
 
-SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/ll_ABOUT_ABHI_ll")
-SUPPORT_GROUP = getenv("SUPPORT_GROUP", "https://t.me/+M4TXiFvtuo1iZmZl")
+SUPPORT_CHANNEL = getenv("SUPPORT_CHANNEL", "https://t.me/TS_AVATAR")
+SUPPORT_GROUP = getenv("SUPPORT_GROUP", "https://t.me/NEW_Group_AVATAR_Society")
 
 # Set this to True if you want the assistant to automatically leave chats after an interval
 AUTO_LEAVING_ASSISTANT = bool(getenv("AUTO_LEAVING_ASSISTANT", False))
@@ -125,6 +125,7 @@ if SUPPORT_GROUP:
         raise SystemExit(
             "[ERROR] - Your SUPPORT_GROUP url is wrong. Please ensure that it starts with https://"
         )
+
 
 
 
